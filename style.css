@@ -1,0 +1,72 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Mono&display=swap');
+
+
+body{ 
+    background-image:url(portrait-5115893_1280.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    color: white;
+}
+ *{
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+
+ }
+ nav{
+     background-color: wheat;
+ }
+ nav ul{
+   list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+ nav ul li{
+    gap: 10px;
+    padding: 20px;
+    list-style: none;
+ }
+ nav ul li :hover{
+border-bottom: 2px solid blue;
+ }
+form{
+    background-color: wheat;
+    width: 400px;
+    height:400px ;
+    margin-top: 250px;
+    margin-left: 30px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.container input{
+    width: 330px;
+    margin-left: 20px;
+    height: 40px;
+    border: none;
+    outline: none;
+
+}
+label{
+    margin-left: 10px;
+    font-size: 20px;
+}
+#email,#password{
+    padding-left: 10px;
+    border: none;
+    
+}
+.container{
+    padding-left: 100px;
+    border: none;
+}
+button{
+    width: 80px;
+    height: 40px;
+    margin-left: 40px;
+    margin-top: 30px;
+}
+button:hover{
+    border-color: bisque;
+}
